@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Code Refactor Pro",
+  "description": "An advanced code analysis and refactoring tool powered by Google Gemini. Paste your code to get optimization suggestions, bug fixes, and documentation.",
+  "requestFramePermissions": []
+}
